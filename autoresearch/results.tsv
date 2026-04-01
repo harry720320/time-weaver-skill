@@ -1,0 +1,9 @@
+commit	quality_score	status	description
+3aadaaff2896ea7c2a1f6ab8f5c6f5df775a05be	10.0	baseline	Initial chapter-generator SKILL.md
+205e06716c658a118000491dcfd277c75cd16c58	10.0	keep	Add structured prompt template
+3bf6d6f134948dd935c21125917d9c32e7adeb4c	10.0	keep	Add quality self-check checklist
+e8a7fbbd670d1371a9c10cc0847d104df381bd32	10.0	keep	Add common mistakes avoidance guide
+ba37a8eba4956015248ddb02f4064ed676a5d162	10.0	keep	Add detailed word count allocation guide
+87fbae444e00099bb0b64b9dd5ba14ad01e99b87	10.0	keep	Add NPC interaction generation guide
+30b9eff8d2ea1c0fa0261813c30b749e6115be21	10.0	keep	Add foreshadowing and clue management guide
+a42c2d8db1d028ddbc6adc421cfef56cf6d7cebe	10.0	keep	Add environment description and atmosphere building guide

@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Local data (not for sharing)
+.learnings/
+output/
+
+# Archives
+time-weaver.zip
+
+# Backup files
+*.backup
+*.bak
+
+# IDE
+.vscode/
+.idea/
+
+# Autoresearch experiment files
+autoresearch/
+results.tsv
+run.log
